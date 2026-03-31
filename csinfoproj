@@ -1,0 +1,13 @@
+
+#datasoyrce prorperties
+spring.datasource.driver-class-name=oracle.jdbc.driver.OracleDriver
+spring.datasource.url=jdbc:oracle:thin:@localhost:1521:orcl
+spring.datasource.username=system
+spring.datasource.password=shivani
+
+#jpa properties
+spring.jpa.show-sql=true
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.database.platform=org.hibernate.dialect.OracleDialect
+spring.jpa.properties.hibernate.enable_lazy_load_no_trans=true
+
